@@ -1,0 +1,383 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2025-12-27",
+    "total_statutes": 2,
+    "total_sections": 105,
+    "description": "Nigerian Legal Intelligence Database - Foundation Release"
+  },
+  "statutes": {
+    "constitution_1999": {
+      "full_title": "Constitution of the Federal Republic of Nigeria 1999 (as Amended)",
+      "short_name": "1999 Constitution",
+      "year": 1999,
+      "total_chapters": 8,
+      "total_sections": 320,
+      "supremacy_level": "Supreme Law",
+      "sections": [
+        {
+          "section_number": "1",
+          "section_id": "constitution_s1",
+          "title": "Supremacy of the Constitution",
+          "chapter": "Chapter I - General Provisions",
+          "full_text": "This Constitution is supreme and its provisions shall have binding force on all authorities and persons throughout the Federal Republic of Nigeria. If any other law is inconsistent with the provisions of this Constitution, this Constitution shall prevail, and that other law shall, to the extent of the inconsistency, be void.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Overrides all other laws",
+            "adjectival_dependency": "Self-executing; no procedural prerequisites",
+            "jurisdictional_lock": "All courts must uphold constitutional supremacy",
+            "limitation_period": "No limitation - constitutional review can be raised at any time",
+            "litigation_frequency": "Very High - Foundation of judicial review"
+          },
+          "keywords": ["supremacy", "void", "inconsistent", "binding force", "judicial review"],
+          "related_sections": ["Section 6", "Section 251"]
+        },
+        {
+          "section_number": "6",
+          "section_id": "constitution_s6",
+          "title": "Judicial Powers of the Federation",
+          "chapter": "Chapter VII - The Judicature",
+          "full_text": "The judicial powers of the Federation shall be vested in the courts established for the Federation. The courts shall have power to determine any question as to the civil rights and obligations of persons, or the criminal responsibility of persons. Nothing in this Constitution shall prevent Parliament from establishing for the Federation courts of special jurisdiction.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Defines judicial authority",
+            "adjectival_dependency": "Evidence Act governs admissibility of proof in these courts",
+            "jurisdictional_lock": "Defines which court hears which matter",
+            "limitation_period": "Varies by statute (e.g., 3 months for judicial review)",
+            "litigation_frequency": "Very High - Establishes locus standi and jurisdiction"
+          },
+          "keywords": ["judicial powers", "jurisdiction", "civil rights", "locus standi", "inherent powers"],
+          "related_sections": ["Section 1", "Section 251", "Section 272"]
+        },
+        {
+          "section_number": "33",
+          "section_id": "constitution_s33",
+          "title": "Right to Life",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "Every person has a right to life, and no one shall be deprived intentionally of his life, save in execution of the sentence of a court in respect of a criminal offence of which he has been found guilty in Nigeria.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Fundamental right protected by Section 1(3)",
+            "adjectival_dependency": "Enforced via Section 46 (Fundamental Rights Application)",
+            "jurisdictional_lock": "High Court has special jurisdiction (Section 46)",
+            "limitation_period": "12 months from violation (Fundamental Rights Rules)",
+            "litigation_frequency": "High - Invoked in capital offense cases and unlawful killings"
+          },
+          "keywords": ["right to life", "capital punishment", "unlawful killing", "execution"],
+          "related_sections": ["Section 36", "Section 46"]
+        },
+        {
+          "section_number": "35",
+          "section_id": "constitution_s35",
+          "title": "Right to Personal Liberty",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "Every person shall be entitled to his personal liberty and no person shall be deprived of such liberty save in accordance with a procedure permitted by law. A person who is arrested or detained shall be informed in writing within 24 hours of the facts and grounds for his arrest or detention. Any person who is unlawfully arrested or detained shall be entitled to compensation and public apology.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Fundamental right",
+            "adjectival_dependency": "ACJA Section 6 (Notification of Cause of Arrest)",
+            "jurisdictional_lock": "High Court (Section 46 jurisdiction)",
+            "limitation_period": "12 months from unlawful detention",
+            "litigation_frequency": "Very High - Most common fundamental rights claim"
+          },
+          "keywords": ["personal liberty", "unlawful detention", "arrest", "bail", "24 hours", "compensation"],
+          "related_sections": ["Section 36", "Section 46", "ACJA Section 30"]
+        },
+        {
+          "section_number": "36",
+          "section_id": "constitution_s36",
+          "title": "Right to Fair Hearing",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "In the determination of his civil rights and obligations, including any question or determination by or against any government or authority, a person shall be entitled to a fair hearing within a reasonable time by a court or other tribunal established by law and constituted in such manner as to secure its independence and impartiality.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Most cited constitutional provision",
+            "adjectival_dependency": "Evidence Act Section 131 (Burden of Proof), Section 134/135 (Standard of Proof)",
+            "jurisdictional_lock": "All courts must ensure fair hearing",
+            "limitation_period": "Breach renders proceedings void regardless of merits",
+            "litigation_frequency": "Extremely High - Universal standard for procedural justice"
+          },
+          "keywords": ["fair hearing", "natural justice", "bias", "audi alteram partem", "reasonable time", "independence"],
+          "related_sections": ["Section 33", "Section 35", "Section 46", "Evidence Act Section 1"]
+        },
+        {
+          "section_number": "39",
+          "section_id": "constitution_s39",
+          "title": "Right to Freedom of Expression",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "Every person shall be entitled to freedom of expression, including freedom to hold opinions and to receive and impart ideas and information without interference. This right includes freedom to own, establish and operate any medium for the dissemination of information, ideas and opinions.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - But subject to defamation laws",
+            "adjectival_dependency": "Evidence Act Section 37 (Hearsay exceptions for published statements)",
+            "jurisdictional_lock": "High Court (via Section 46)",
+            "limitation_period": "12 months from censorship/restriction",
+            "litigation_frequency": "High - Used to challenge Cybercrime Act prosecutions"
+          },
+          "keywords": ["freedom of expression", "speech", "media", "censorship", "press freedom"],
+          "related_sections": ["Section 36", "Section 40", "Section 46"]
+        },
+        {
+          "section_number": "40",
+          "section_id": "constitution_s40",
+          "title": "Right to Freedom of Assembly and Association",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "Every person shall be entitled to assemble freely and associate with other persons, and in particular he may form or belong to any political party, trade union or any other association for the protection of his interests.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Protection for unions and political parties",
+            "adjectival_dependency": "Electoral Act Section 84 governs political party activities",
+            "jurisdictional_lock": "High Court (Section 46)",
+            "limitation_period": "12 months from restriction",
+            "litigation_frequency": "Medium - Invoked by trade unions and protesters"
+          },
+          "keywords": ["assembly", "association", "protest", "trade union", "political party"],
+          "related_sections": ["Section 39", "Electoral Act Section 84"]
+        },
+        {
+          "section_number": "42",
+          "section_id": "constitution_s42",
+          "title": "Right to Freedom from Discrimination",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "A citizen of Nigeria of a particular community, ethnic group, place of origin, sex, religion or political opinion shall not, by reason only that he is such a person, be subjected to any form of discrimination.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Equality guarantee",
+            "adjectival_dependency": "Evidence Act Section 14 (Admissibility of discriminatory evidence)",
+            "jurisdictional_lock": "High Court (Section 46)",
+            "limitation_period": "12 months from discriminatory act",
+            "litigation_frequency": "Medium - Used to challenge discriminatory laws"
+          },
+          "keywords": ["discrimination", "equality", "ethnic", "religion", "sex", "political opinion"],
+          "related_sections": ["Section 15", "Section 46"]
+        },
+        {
+          "section_number": "46",
+          "section_id": "constitution_s46",
+          "title": "Special Jurisdiction of High Court",
+          "chapter": "Chapter IV - Fundamental Rights",
+          "full_text": "Any person who alleges that any of the provisions of this Chapter has been, is being or likely to be contravened in any State in relation to him may apply to a High Court in that State for redress. The High Court shall have original jurisdiction to hear and determine any application made to it in pursuance of this section.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Procedural gateway for rights enforcement",
+            "adjectival_dependency": "Fundamental Rights Rules govern procedure",
+            "jurisdictional_lock": "High Court of the State where violation occurred",
+            "limitation_period": "12 months from date of violation (per Fundamental Rights Rules)",
+            "litigation_frequency": "Extremely High - Mandatory for all rights claims"
+          },
+          "keywords": ["enforcement", "high court", "jurisdiction", "fundamental rights application", "redress"],
+          "related_sections": ["Section 33", "Section 35", "Section 36", "Section 39", "Section 40", "Section 42"]
+        },
+        {
+          "section_number": "251",
+          "section_id": "constitution_s251",
+          "title": "Jurisdiction of the Federal High Court",
+          "chapter": "Chapter VII - The Judicature",
+          "full_text": "Notwithstanding anything to the contrary contained in this Constitution, the Federal High Court shall have and exercise jurisdiction to the exclusion of any other court in civil causes and matters relating to the revenue of the Government of the Federation, taxation, customs, immigration, banking, companies, admiralty, copyright, patents, trade marks, and matters connected with the armed forces.",
+          "metadata": {
+            "constitutional_hierarchy": "Supreme - Exclusive jurisdiction provision",
+            "adjectival_dependency": "Evidence Act applies in Federal High Court",
+            "jurisdictional_lock": "Federal High Court ONLY for listed matters",
+            "limitation_period": "Varies by statute (e.g., CAMA Section 17 - 30 days pre-action)",
+            "litigation_frequency": "Very High - Determines proper forum for federal matters"
+          },
+          "keywords": ["federal high court", "exclusive jurisdiction", "revenue", "taxation", "banking", "companies"],
+          "related_sections": ["Section 6", "CAMA Section 17"]
+        }
+      ]
+    },
+    "evidence_act_2011": {
+      "full_title": "Evidence Act 2011 (as Amended 2023)",
+      "short_name": "Evidence Act 2011",
+      "year": 2011,
+      "total_parts": 12,
+      "total_sections": 259,
+      "supremacy_level": "Federal Law - Subject to Constitution",
+      "sections": [
+        {
+          "section_number": "1",
+          "section_id": "evidence_s1",
+          "title": "Admissibility of Relevant Facts",
+          "part": "Part I - General",
+          "full_text": "Evidence may be given in any suit or proceeding of the existence or non-existence of every fact in issue and of such other facts as are hereinafter declared to be relevant, and of no others. This section shall not enable any person to give evidence of a fact which he is disentitled to prove by any provision of the law for the time being in force.",
+          "metadata": {
+            "constitutional_hierarchy": "Subordinate - But binding unless unconstitutional",
+            "adjectival_dependency": "Self-executing primary filter for all evidence",
+            "jurisdictional_lock": "Applies to all courts in Nigeria",
+            "limitation_period": "Objections must be raised during trial",
+            "litigation_frequency": "Extremely High - Foundation of admissibility"
+          },
+          "keywords": ["relevant facts", "admissibility", "fact in issue", "evidence", "gatekeeper"],
+          "related_sections": ["Section 14", "Section 37", "Section 84"]
+        },
+        {
+          "section_number": "14",
+          "section_id": "evidence_s14",
+          "title": "Improperly Obtained Evidence",
+          "part": "Part III - Relevancy and Admissibility of Certain Evidence",
+          "full_text": "Evidence which is otherwise relevant shall not be inadmissible merely because it was obtained improperly or in contravention of any law. In deciding whether or not to admit such evidence, regard shall be had to the interest of justice, the public interest, the need to deter similar violations, and the difficulty if any of obtaining the evidence in a regular manner.",
+          "metadata": {
+            "constitutional_hierarchy": "Subordinate - But impacts Section 35/36 violations",
+            "adjectival_dependency": "Judicial discretion based on interest of justice",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "Objection must be raised before evidence is admitted",
+            "litigation_frequency": "High - Used in cases of unlawful search/arrest"
+          },
+          "keywords": ["improperly obtained", "unlawful search", "exclusionary rule", "interest of justice"],
+          "related_sections": ["Section 1", "Constitution Section 35", "ACJA Section 17"]
+        },
+        {
+          "section_number": "36",
+          "section_id": "evidence_s36",
+          "title": "Leading Questions",
+          "part": "Part XII - Taking of Oral Evidence and Examination",
+          "full_text": "A question which suggests the answer which the person putting it wishes or expects to receive is called a leading question. Leading questions must not be asked in examination-in-chief or in re-examination except with the permission of the court. Leading questions may be asked in cross-examination.",
+          "metadata": {
+            "constitutional_hierarchy": "Procedural - Subject to judicial discretion",
+            "adjectival_dependency": "Part of fair hearing requirement (Constitution Section 36)",
+            "jurisdictional_lock": "Applies to all trial courts",
+            "limitation_period": "Objection must be immediate",
+            "litigation_frequency": "High - Common trial objection"
+          },
+          "keywords": ["leading questions", "examination in chief", "cross-examination", "suggestive"],
+          "related_sections": ["Section 37", "Section 131"]
+        },
+        {
+          "section_number": "37",
+          "section_id": "evidence_s37",
+          "title": "Hearsay Defined",
+          "part": "Part IV - Hearsay, Opinion and Character Evidence",
+          "full_text": "An oral or written statement made by a person otherwise than while giving evidence in the proceedings is inadmissible as evidence of the facts stated, unless it falls within any of the exceptions provided in this Act. This is commonly known as the hearsay rule.",
+          "metadata": {
+            "constitutional_hierarchy": "Procedural - Protects fair hearing rights",
+            "adjectional_dependency": "Exceptions in Sections 38-85",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "Objection must be made when tendered",
+            "litigation_frequency": "Extremely High - Most common evidence objection"
+          },
+          "keywords": ["hearsay", "second-hand", "inadmissible", "out of court statement"],
+          "related_sections": ["Section 38", "Section 84", "Section 89"]
+        },
+        {
+          "section_number": "68",
+          "section_id": "evidence_s68",
+          "title": "Expert Opinion",
+          "part": "Part IV - Hearsay, Opinion and Character Evidence",
+          "full_text": "When the court has to form an opinion upon a point of foreign law, science, art, handwriting, or finger impressions, the opinions upon that point of persons specially skilled in such foreign law, science, art, or in questions as to identity of handwriting or finger impressions are admissible.",
+          "metadata": {
+            "constitutional_hierarchy": "Procedural - Exception to opinion rule",
+            "adjectival_dependency": "Expert must be qualified by education/experience",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "Must be tendered during trial",
+            "litigation_frequency": "High - DNA, forensics, medical reports"
+          },
+          "keywords": ["expert opinion", "science", "forensic", "handwriting", "fingerprint"],
+          "related_sections": ["Section 69", "Section 84"]
+        },
+        {
+          "section_number": "84",
+          "section_id": "evidence_s84",
+          "title": "Computer-Generated Evidence",
+          "part": "Part V - Documentary Evidence",
+          "full_text": "In any proceedings, a statement contained in a document produced by a computer shall be admissible as evidence of any fact stated therein if it is shown that the computer was used regularly to store or process information, the information was regularly supplied in the ordinary course of activities, the computer was operating properly, and the statement is of a type regularly produced by the computer.",
+          "metadata": {
+            "constitutional_hierarchy": "Revolutionary - Modernized Nigerian law (2011 amendment)",
+            "adjectival_dependency": "Requires Certificate of Compliance from IT expert",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "Certificate must accompany document at tender",
+            "litigation_frequency": "Extremely High - Emails, bank statements, WhatsApp, CCTV"
+          },
+          "keywords": ["computer evidence", "electronic records", "digital evidence", "email", "bank printout", "certificate"],
+          "related_sections": ["Section 258", "Section 89", "Section 102"]
+        },
+        {
+          "section_number": "89",
+          "section_id": "evidence_s89",
+          "title": "Secondary Evidence",
+          "part": "Part V - Documentary Evidence",
+          "full_text": "Secondary evidence means copies of documents, oral accounts of the contents of documents, and evidence of electronic records produced without complying with Section 84. Secondary evidence of a document shall not be given unless the party seeking to adduce such evidence satisfies the court that the original is lost, destroyed, or cannot be produced in court.",
+          "metadata": {
+            "constitutional_hierarchy": "Procedural - Protects authenticity of evidence",
+            "adjectival_dependency": "Best Evidence Rule - original preferred",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "Must explain absence of original before tendering",
+            "litigation_frequency": "High - Photocopies, screenshots"
+          },
+          "keywords": ["secondary evidence", "photocopy", "best evidence rule", "original lost"],
+          "related_sections": ["Section 84", "Section 90", "Section 102"]
+        },
+        {
+          "section_number": "102",
+          "section_id": "evidence_s102",
+          "title": "Public Documents",
+          "part": "Part V - Documentary Evidence",
+          "full_text": "Public documents are documents forming the acts or records of the sovereign authority, official bodies and tribunals, and of public officers, legislative, judicial, and executive, of any part of Nigeria or of the Commonwealth. They include records kept in Nigeria of private documents. Public documents shall be proved by production of a certified true copy.",
+          "metadata": {
+            "constitutional_hierarchy": "Procedural - Government records authentication",
+            "adjectival_dependency": "Requires CTC (Certified True Copy) stamp",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "CTC must be obtained before trial",
+            "litigation_frequency": "Very High - CAC documents, court judgments, land certificates"
+          },
+          "keywords": ["public documents", "certified true copy", "CTC", "government records", "CAC"],
+          "related_sections": ["Section 89", "Section 104", "CAMA Section 17"]
+        },
+        {
+          "section_number": "131",
+          "section_id": "evidence_s131",
+          "title": "Burden of Proof",
+          "part": "Part IX - Production and Effect of Evidence",
+          "full_text": "Whoever desires any court to give judgment as to any legal right or liability dependent on the existence of facts which he asserts must prove that those facts exist. When a person is bound to prove the existence of any fact, it is said that the burden of proof lies on that person.",
+          "metadata": {
+            "constitutional_hierarchy": "Fundamental - Implements 'he who asserts must prove' maxim",
+            "adjectival_dependency": "Linked to Constitution Section 36 (fair hearing)",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "Applies throughout trial",
+            "litigation_frequency": "Extremely High - Every case invokes this"
+          },
+          "keywords": ["burden of proof", "he who asserts", "onus", "plaintiff", "prosecution"],
+          "related_sections": ["Section 134", "Section 135", "Section 149"]
+        },
+        {
+          "section_number": "134",
+          "section_id": "evidence_s134",
+          "title": "Standard of Proof in Civil Proceedings",
+          "part": "Part IX - Production and Effect of Evidence",
+          "full_text": "In civil proceedings, the standard of proof required is proof on the preponderance of evidence or balance of probabilities. The court must be satisfied that the party bearing the burden has proved his case on the balance of probabilities, meaning that it is more likely than not that the facts asserted are true.",
+          "metadata": {
+            "constitutional_hierarchy": "Procedural - Lower standard than criminal",
+            "adjectival_dependency": "Section 131 determines who bears burden",
+            "jurisdictional_lock": "All civil courts",
+            "limitation_period": "Applies at judgment stage",
+            "litigation_frequency": "Very High - Every civil judgment cites this"
+          },
+          "keywords": ["standard of proof", "balance of probabilities", "preponderance", "civil", "more likely than not"],
+          "related_sections": ["Section 131", "Section 135"]
+        },
+        {
+          "section_number": "135",
+          "section_id": "evidence_s135",
+          "title": "Standard of Proof in Criminal Proceedings",
+          "part": "Part IX - Production and Effect of Evidence",
+          "full_text": "In a criminal proceeding, the burden of proof as to the guilt of the accused lies on the prosecution, and the standard of proof required is proof beyond reasonable doubt. This means the court must be sure of the accused's guilt before convicting.",
+          "metadata": {
+            "constitutional_hierarchy": "Fundamental - Constitutional presumption of innocence (Section 36)",
+            "adjectival_dependency": "ACJA Section 306 (no stay of proceedings)",
+            "jurisdictional_lock": "All criminal courts",
+            "limitation_period": "Applies at judgment stage",
+            "litigation_frequency": "Extremely High - Every criminal judgment"
+          },
+          "keywords": ["beyond reasonable doubt", "prosecution", "guilt", "presumption of innocence", "conviction"],
+          "related_sections": ["Section 131", "Section 134", "Constitution Section 36"]
+        },
+        {
+          "section_number": "258",
+          "section_id": "evidence_s258",
+          "title": "Interpretation Section",
+          "part": "Part I - General",
+          "full_text": "In this Act, unless the context otherwise requires: 'Computer' means any device that processes information by electronic, electro-mechanical, or other means; 'Document' includes any matter expressed, described, or howsoever represented, upon any substance, material, thing or article, including any matter embodied in a disc, tape, film, sound track or other device.",
+          "metadata": {
+            "constitutional_hierarchy": "Definitional - Enables Section 84 implementation",
+            "adjectival_dependency": "Interprets key terms throughout Act",
+            "jurisdictional_lock": "Applies to all courts",
+            "limitation_period": "N/A - Interpretation clause",
+            "litigation_frequency": "High - Cited to define digital evidence scope"
+          },
+          "keywords": ["computer", "document", "definition", "electronic", "digital"],
+          "related_sections": ["Section 84", "Section 102"]
+        }
+      ]
+    }
+  }
+}

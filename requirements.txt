@@ -1,0 +1,9 @@
+# No dependencies required for v0.1.0
+# All features use Python standard library
+
+# Future dependencies (v0.2.0+):
+# openai==1.0.0              # AI semantic search
+# anthropic==0.5.0           # Claude integration
+# sentence-transformers==2.2.0  # Local semantic search
+# flask==3.0.0               # Web API (v0.4.0)
+# fastapi==0.104.0           # REST API alternative
